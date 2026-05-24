@@ -10,7 +10,7 @@ export default defineConfig({
     tsconfigPaths({ projects: ["./tsconfig.json"] }),
     tanstackStart({
       ssr: false,
-      server: { entry: "server" },
+      server: { preset: "vercel" },
     }),
     viteReact(),
   ],
