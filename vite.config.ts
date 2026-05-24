@@ -9,6 +9,7 @@ export default defineConfig({
     tailwindcss(),
     tsconfigPaths({ projects: ["./tsconfig.json"] }),
     tanstackStart({
+      ssr: false,
       server: { entry: "server" },
     }),
     viteReact(),
