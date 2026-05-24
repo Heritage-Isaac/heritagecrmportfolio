@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import heroImage from "@/assets/WhatsApp Image 2026-05-23 at 19.32.13.jpeg";
 import photo2 from "@/assets/photo-2.jpg";
@@ -9,7 +10,7 @@ import galleryImage4 from "@/assets/WhatsApp Image 2026-05-23 at 19.32.15.jpeg";
 import galleryImage5 from "@/assets/WhatsApp Image 2026-05-23 at 19.34.27.jpeg";
 import galleryVideo from "@/assets/WhatsApp Video 2026-05-23 at 19.32.15.mp4";
 import resumePdf from "@/assets/Oluwafemi_Morerinayo_CV.pdf";
-import { Mail, Phone, Linkedin, ArrowUpRight, Headphones, Calendar, Users, MessageCircle, Monitor, Globe, Video, Database, FileText, MessageSquare, MapPin, Check } from "lucide-react";
+import { Mail, Phone, Linkedin, ArrowUpRight, Headphones, Calendar, Users, MessageCircle, Monitor, Globe, Video, Database, FileText, MessageSquare, MapPin, Check, Menu, X } from "lucide-react";
 
 export const Route = createFileRoute("/")({
   component: Index,
@@ -67,6 +68,8 @@ const galleryMedia = [
 ];
 
 function Index() {
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
+
   return (
     <div className="min-h-screen bg-background text-foreground">
       <header className="fixed top-0 inset-x-0 z-50 backdrop-blur-md bg-background/70 border-b border-border/60">
@@ -79,10 +82,29 @@ function Index() {
             <a href="#contact" className="hover:text-foreground transition">Contact</a>
             <a href={resumePdf} target="_blank" rel="noreferrer" className="hover:text-foreground transition">View Resume</a>
           </div>
-          <a href="mailto:moyinoluwaoluwafemi2@gmail.com" className="inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:gap-2.5 transition-all">
-            Hire Me <ArrowUpRight className="w-4 h-4" />
-          </a>
+          <div className="flex items-center gap-4">
+            <a href="mailto:moyinoluwaoluwafemi2@gmail.com" className="inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:gap-2.5 transition-all">
+              Hire Me <ArrowUpRight className="w-4 h-4" />
+            </a>
+            <button 
+              className="md:hidden p-2 -mr-2 text-foreground"
+              onClick={() => setIsMenuOpen(!isMenuOpen)}
+            >
+              {isMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+            </button>
+          </div>
         </nav>
+        {isMenuOpen && (
+          <div className="md:hidden border-t border-border/60 bg-background/95 backdrop-blur-md">
+            <div className="px-6 py-6 flex flex-col gap-6 text-sm text-muted-foreground">
+              <a href="#about" onClick={() => setIsMenuOpen(false)} className="hover:text-foreground transition">About</a>
+              <a href="#services" onClick={() => setIsMenuOpen(false)} className="hover:text-foreground transition">Services</a>
+              <a href="#experience" onClick={() => setIsMenuOpen(false)} className="hover:text-foreground transition">Experience</a>
+              <a href="#contact" onClick={() => setIsMenuOpen(false)} className="hover:text-foreground transition">Contact</a>
+              <a href={resumePdf} onClick={() => setIsMenuOpen(false)} target="_blank" rel="noreferrer" className="hover:text-foreground transition">View Resume</a>
+            </div>
+          </div>
+        )}
       </header>
 
       <section id="top" className="pt-32 pb-24 px-6">
@@ -95,7 +117,7 @@ function Index() {
               </span>
               <p className="text-sm tracking-[0.15em] text-primary font-medium">Available for new roles</p>
             </div>
-            <h1 className="font-display text-[clamp(1.75rem,4vw,3.5rem)] leading-[1.05]">
+            <h1 className="font-display text-[clamp(2.5rem,7vw,3.5rem)] leading-[1.05]">
               People First<br />
               <em className="italic text-primary">Support</em>, Delivered<br />
               With Care.
@@ -181,6 +203,11 @@ function Index() {
                 </div>
               </article>
             ))}
+          </div>
+          <div className="mt-10 flex justify-center">
+            <a href={resumePdf} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:gap-2.5 transition-all">
+              View Resume <ArrowUpRight className="w-4 h-4" />
+            </a>
           </div>
         </div>
       </section>
