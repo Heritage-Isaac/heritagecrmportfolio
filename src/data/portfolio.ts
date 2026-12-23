@@ -58,7 +58,7 @@ export const PROFILE = {
   heroHeadlineTail: "Built",
   heroHeadlineLine3: "On Resolution.",
   heroSummary:
-    "I’m Heritage Isaac — a Customer Service and Technical Support professional with 3+ years of experience supporting customers and resolving issues across fintech, digital payment, and educational technology environments. Experienced in handling failed transactions, delayed transfers, payment discrepancies, portal complaints, and technical escalations. Currently coordinating frontline support and specialist engineering teams for a university eCampus platform, while working with payment gateway providers to investigate issues and follow them through to resolution.",
+    "I’m Heritage Isaac — a Customer Service & Technical Support Lead with 3+ years resolving payment discrepancies, failed transfers, and portal escalations alongside engineering and gateway teams.",
   yearsLabel: "3+ Yrs",
   yearsSublabel: "Support & Ops",
   marqueeRoles: [
