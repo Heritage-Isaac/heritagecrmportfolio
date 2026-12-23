@@ -11,7 +11,7 @@ export function ServicesSection() {
               Four ways I help teams resolve issues fast.
             </h2>
           </div>
-          <p className="text-muted-foreground max-w-sm">
+          <p className="text-muted-foreground max-w-sm text-justify">
             From failed payment reconciliations to university portal complaints and engineering
             escalations—I investigate and follow through until solved.
           </p>
@@ -24,7 +24,7 @@ export function ServicesSection() {
             >
               <service.icon className="w-7 h-7 text-primary mb-6" strokeWidth={1.5} />
               <h3 className="font-display text-2xl mb-3">{service.title}</h3>
-              <p className="text-muted-foreground leading-relaxed">{service.desc}</p>
+              <p className="text-muted-foreground leading-relaxed text-justify">{service.desc}</p>
             </div>
           ))}
         </div>

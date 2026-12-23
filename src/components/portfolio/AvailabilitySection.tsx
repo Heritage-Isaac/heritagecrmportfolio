@@ -24,7 +24,7 @@ export function AvailabilitySection() {
               SOPs, escalations &amp; documentation
             </p>
             <p className="font-display text-2xl">Yes — completely comfortable.</p>
-            <p className="text-muted-foreground text-sm mt-2">
+            <p className="text-muted-foreground text-sm mt-2 text-justify">
               I follow process, bridge frontline support and engineering, and keep documentation
               tight.
             </p>
@@ -46,7 +46,7 @@ export function AvailabilitySection() {
               </div>
             ))}
           </div>
-          <p className="text-sm text-muted-foreground mt-6">
+          <p className="text-sm text-muted-foreground mt-6 text-justify">
             Also available fully remote for customer and IT support roles.
           </p>
         </div>

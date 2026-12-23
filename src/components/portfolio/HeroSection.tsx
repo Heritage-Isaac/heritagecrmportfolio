@@ -27,7 +27,7 @@ export function HeroSection({ portraitUrl }: HeroSectionProps) {
             <br />
             {PROFILE.heroHeadlineLine3}
           </h1>
-          <p className="mt-8 max-w-xl text-base text-muted-foreground leading-relaxed">
+          <p className="mt-8 max-w-xl text-base text-muted-foreground leading-relaxed text-justify">
             {PROFILE.heroSummary}
           </p>
           <div className="mt-10 flex flex-wrap gap-3">

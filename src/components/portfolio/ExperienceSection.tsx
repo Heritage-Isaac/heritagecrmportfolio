@@ -32,7 +32,7 @@ export function ExperienceSection({ resumeUrl }: ExperienceSectionProps) {
                   {item.bullets.map((bullet) => (
                     <li key={bullet} className="flex gap-3 text-muted-foreground leading-relaxed">
                       <span className="text-primary mt-2 flex-shrink-0">—</span>
-                      <span>{bullet}</span>
+                      <span className="text-justify">{bullet}</span>
                     </li>
                   ))}
                 </ul>
