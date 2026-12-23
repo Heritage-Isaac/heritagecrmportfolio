@@ -43,7 +43,9 @@ export function ContactFooter() {
       </section>
 
       <footer className="px-6 pb-10 pt-8 text-center text-sm text-muted-foreground">
-        <p>© {new Date().getFullYear()} {PROFILE.fullName}. Crafted with care in Nigeria.</p>
+        <p>
+          © {new Date().getFullYear()} {PROFILE.fullName}. Crafted with care in Nigeria.
+        </p>
         <p className="mt-2">
           Designed and built by{" "}
           <a

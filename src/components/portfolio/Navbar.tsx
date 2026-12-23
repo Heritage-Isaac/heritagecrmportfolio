@@ -29,7 +29,12 @@ export function Navbar({ resumeUrl }: NavbarProps) {
               {link.label}
             </a>
           ))}
-          <a href={resumeUrl} target="_blank" rel="noreferrer" className="hover:text-foreground transition">
+          <a
+            href={resumeUrl}
+            target="_blank"
+            rel="noreferrer"
+            className="hover:text-foreground transition"
+          >
             View Resume
           </a>
         </div>

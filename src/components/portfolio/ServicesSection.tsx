@@ -18,7 +18,10 @@ export function ServicesSection() {
         </div>
         <div className="grid sm:grid-cols-2 gap-px bg-border rounded-3xl overflow-hidden border border-border">
           {SERVICES.map((service) => (
-            <div key={service.title} className="bg-background p-8 md:p-10 hover:bg-secondary/50 transition">
+            <div
+              key={service.title}
+              className="bg-background p-8 md:p-10 hover:bg-secondary/50 transition"
+            >
               <service.icon className="w-7 h-7 text-primary mb-6" strokeWidth={1.5} />
               <h3 className="font-display text-2xl mb-3">{service.title}</h3>
               <p className="text-muted-foreground leading-relaxed">{service.desc}</p>

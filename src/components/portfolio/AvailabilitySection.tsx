@@ -11,7 +11,10 @@ export function AvailabilitySection() {
           <ul className="space-y-3">
             {CHANNELS.map((channel) => (
               <li key={channel.label} className="flex items-start gap-3">
-                <channel.icon className="w-5 h-5 text-primary mt-0.5 flex-shrink-0" strokeWidth={2} />
+                <channel.icon
+                  className="w-5 h-5 text-primary mt-0.5 flex-shrink-0"
+                  strokeWidth={2}
+                />
                 <span>{channel.label}</span>
               </li>
             ))}
@@ -22,7 +25,8 @@ export function AvailabilitySection() {
             </p>
             <p className="font-display text-2xl">Yes — completely comfortable.</p>
             <p className="text-muted-foreground text-sm mt-2">
-              I follow process, bridge frontline support and engineering, and keep documentation tight.
+              I follow process, bridge frontline support and engineering, and keep documentation
+              tight.
             </p>
           </div>
         </div>

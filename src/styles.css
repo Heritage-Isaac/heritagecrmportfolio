@@ -79,8 +79,8 @@
   --accent-foreground: oklch(0.3 0.05 255);
   --destructive: oklch(0.55 0.2 25);
   --destructive-foreground: oklch(0.98 0.01 80);
-  --border: oklch(0.90 0.02 255);
-  --input: oklch(0.90 0.02 255);
+  --border: oklch(0.9 0.02 255);
+  --input: oklch(0.9 0.02 255);
   --ring: oklch(0.55 0.18 255);
   --shadow-soft: 0 20px 60px -20px oklch(0.55 0.18 255 / 0.15);
   --font-display: "Fraunces", Georgia, serif;
@@ -96,7 +96,7 @@
   --sidebar-primary-foreground: oklch(0.99 0.01 255);
   --sidebar-accent: oklch(0.95 0.03 255);
   --sidebar-accent-foreground: oklch(0.35 0.05 255);
-  --sidebar-border: oklch(0.90 0.02 255);
+  --sidebar-border: oklch(0.9 0.02 255);
   --sidebar-ring: oklch(0.55 0.18 255);
 }
 
@@ -146,16 +146,25 @@
     font-family: var(--font-body);
   }
 
-  h1, h2, h3, h4 {
+  h1,
+  h2,
+  h3,
+  h4 {
     font-family: var(--font-display);
     font-weight: 400;
     letter-spacing: -0.02em;
   }
 
-  .font-display { font-family: var(--font-display); }
+  .font-display {
+    font-family: var(--font-display);
+  }
 }
 
 @keyframes scroll {
-  from { transform: translateX(0); }
-  to { transform: translateX(-50%); }
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
 }
