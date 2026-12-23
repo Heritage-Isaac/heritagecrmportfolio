@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://heritage-crm-portfolio.vercel.app/sitemap.xml

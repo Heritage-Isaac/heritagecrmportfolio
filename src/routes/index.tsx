@@ -19,17 +19,32 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Portfolio of Heritage Isaac — Customer Service and Technical Support professional with 3+ years of experience across fintech, digital payments, and educational technology.",
+          "Heritage Isaac is a Customer Service and Technical Support professional with 3+ years of experience resolving payment discrepancies, eCampus portal escalations, and gateway issues across fintech and edtech.",
       },
-    ],
-    links: [
-      { rel: "preconnect", href: "https://fonts.googleapis.com" },
-      { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "" },
       {
-        rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=Inter:wght@300;400;500;600&display=swap",
+        property: "og:title",
+        content: "Heritage Isaac — Customer Service & Technical Support Lead",
+      },
+      {
+        property: "og:description",
+        content:
+          "3+ years resolving failed transactions, payment discrepancies, portal complaints, and technical escalations across fintech, digital payments, and educational technology.",
+      },
+      {
+        property: "og:image",
+        content: "https://heritage-crm-portfolio.vercel.app/og-image.png",
+      },
+      {
+        name: "twitter:title",
+        content: "Heritage Isaac — Customer Service & Technical Support Lead",
+      },
+      {
+        name: "twitter:description",
+        content:
+          "3+ years resolving failed transactions, payment discrepancies, portal complaints, and technical escalations across fintech and edtech.",
       },
     ],
+    links: [{ rel: "canonical", href: "https://heritage-crm-portfolio.vercel.app/" }],
   }),
 });
 
