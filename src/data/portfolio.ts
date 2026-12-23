@@ -58,7 +58,7 @@ export const PROFILE = {
   heroHeadlineTail: "Built",
   heroHeadlineLine3: "On Resolution.",
   heroSummary:
-    "I’m Heritage Isaac — a Customer Service & Technical Support Lead with 3+ years resolving payment discrepancies, failed transfers, and portal escalations alongside engineering and gateway teams.",
+    "I’m Heritage Isaac — a Customer Service & Technical Support professional with 3+ years of experience turning urgent customer inquiries, tricky technical issues, and busy queues into calm, resolved conversations.",
   yearsLabel: "3+ Yrs",
   yearsSublabel: "Support & Ops",
   marqueeRoles: [
